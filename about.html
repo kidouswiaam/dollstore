@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - The Dollies</title>
+  <meta name="description" content="Learn about The Dollies - Our story, values, and handmade crochet process">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+</head>
+<body class="min-h-screen pt-20">
+  <!-- Navbar -->
+  <nav class="navbar fixed top-0 left-0 right-0 z-50">
+    <div class="container">
+      <div class="flex items-center justify-between py-4">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-2">
+          <span class="text-3xl">🧸</span>
+          <span class="text-2xl font-bold" style="font-family: 'Playfair Display', serif; color: var(--text-dark)">The Dollies</span>
+        </a>
+        
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="font-semibold hover:opacity-70 transition" style="color: var(--text-dark)">Home</a>
+          <a href="shop.html" class="font-semibold hover:opacity-70 transition" style="color: var(--text-dark)">Shop</a>
+          <a href="custom-order.html" class="font-semibold hover:opacity-70 transition" style="color: var(--text-dark)">Custom Order</a>
+          <a href="about.html" class="font-semibold hover:opacity-70 transition" style="color: var(--mint-green)">About</a>
+          <a href="cart.html" class="relative font-semibold hover:opacity-70 transition" style="color: var(--text-dark)">
+            Cart
+            <span id="cart-count" class="cart-badge" style="display: none;">0</span>
+          </a>
+        </div>
+        
+        <!-- Theme Toggle & Mobile Menu Button -->
+        <div class="flex items-center gap-4">
+          <div id="theme-toggle" class="theme-toggle" role="button" aria-label="Toggle dark mode"></div>
+          <button id="menu-btn" class="md:hidden p-2" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu fixed top-0 left-0 h-full w-64 bg-white shadow-lg z-50 p-6">
+      <div class="flex justify-between items-center mb-8">
+        <span class="text-xl font-bold">Menu</span>
+        <button id="close-menu" aria-label="Close menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-col gap-4">
+        <a href="index.html" class="text-lg font-semibold">Home</a>
+        <a href="shop.html" class="text-lg font-semibold">Shop</a>
+        <a href="custom-order.html" class="text-lg font-semibold">Custom Order</a>
+        <a href="about.html" class="text-lg font-semibold" style="color: var(--mint-green)">About</a>
+        <a href="cart.html" class="text-lg font-semibold">Cart</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section py-16" style="min-height: auto; padding-top: 100px;">
+    <div class="container">
+      <div class="text-center max-w-3xl mx-auto">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4" style="color: var(--text-dark)">
+          Our Story
+        </h1>
+        <p class="text-lg" style="color: var(--text-light)">
+          The love behind every stitch
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section class="py-16">
+    <div class="container">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="text-sm font-semibold uppercase tracking-widest" style="color: var(--mint-green)">Our Journey</span>
+          <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-6" style="color: var(--text-dark)">
+            How It All Began
+          </h2>
+          <div class="space-y-4" style="color: var(--text-light)">
+            <p>
+              The Dollies was born from a simple love – the love for handmade crafts and the joy they bring. What started as a hobby during quiet evenings has transformed into a passion for creating companions that bring comfort and happiness to people of all ages.
+            </p>
+            <p>
+              Every doll I create carries a piece of my heart. I believe that every child deserves a special friend that's unique, safe, and made with care. That's why each and every doll is handcrafted with meticulous attention to detail.
+            </p>
+            <p>
+              When you hold one of our dolls, you're not just holding a toy – you're holding hours of careful craftsmanship, countless moments of creativity, and unlimited love stitched into every seam.
+            </p>
+          </div>
+        </div>
+        
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden shadow-lg" style="background: linear-gradient(135deg, var(--doll-pink-light), var(--doll-lavender-light));">
+            <img src="assetsimages/doll20260214222630.png" alt="Our story" class="w-full h-80 md:h-96 object-cover">
+          </div>
+          <!-- Floating badge -->
+          <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-4 shadow-lg">
+            <p class="text-3xl font-bold" style="color: var(--mint-green)">2020</p>
+            <p class="text-sm" style="color: var(--text-light)">Started crafting</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values Section -->
+  <section class="py-16" style="background: linear-gradient(135deg, var(--doll-mint-light), var(--doll-lavender-light));">
+    <div class="container">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4" style="color: var(--text-dark)">Our Values</h2>
+        <p class="text-lg max-w-2xl mx-auto" style="color: var(--text-light)">
+          What drives us to create the perfect companion for you
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl p-8 text-center shadow-lg">
+          <div class="w-20 h-20 mx-auto mb-4 rounded-full flex items-center justify-center" style="background: var(--doll-pink-light);">
+            <span class="text-4xl">💖</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3" style="color: var(--text-dark)">Made with Love</h3>
+          <p style="color: var(--text-light)">Every doll is created with genuine care and affection. We put our heart into every stitch, knowing that our creations will become beloved companions.</p>
+        </div>
+        
+        <div class="bg-white rounded-2xl p-8 text-center shadow-lg">
+          <div class="w-20 h-20 mx-auto mb-4 rounded-full flex items-center justify-center" style="background: var(--mint-green-light);">
+            <span class="text-4xl">🛡️</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3" style="color: var(--text-dark)">Safety First</h3>
+          <p style="color: var(--text-light)">We use only hypoallergenic, child-safe materials. Every component is carefully selected to ensure the gentlest touch for sensitive skin.</p>
+        </div>
+        
+        <div class="bg-white rounded-2xl p-8 text-center shadow-lg">
+          <div class="w-20 h-20 mx-auto mb-4 rounded-full flex items-center justify-center" style="background: var(--pastel-lavender-light);">
+            <span class="text-4xl">✨</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3" style="color: var(--text-dark)">Unique & Special</h3>
+          <p style="color: var(--text-light)">No two dolls are exactly alike. Each one has its own character and charm, making it a truly one-of-a-kind treasure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Process -->
+  <section class="py-16">
+    <div class="container">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4" style="color: var(--text-dark)">The Making of a Doll</h2>
+        <p class="text-lg max-w-2xl mx-auto" style="color: var(--text-light)">
+          From yarn to cuddly companion – see how each doll comes to life
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-4 gap-6">
+        <!-- Step 1 -->
+        <div class="text-center">
+          <div class="relative mb-4">
+            <div class="w-24 h-24 mx-auto rounded-full flex items-center justify-center" style="background: var(--mint-green-light);">
+              <span class="text-4xl">🧶</span>
+            </div>
+            <div class="absolute -top-2 -right-2 w-8 h-8 rounded-full text-white font-bold flex items-center justify-center" style="background: var(--mint-green);">1</div>
+          </div>
+          <h3 class="font-semibold mb-2" style="color: var(--text-dark)">Selecting Yarn</h3>
+          <p class="text-sm" style="color: var(--text-light)">Choosing the softest, highest quality yarn in the perfect colors</p>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="text-center">
+          <div class="relative mb-4">
+            <div class="w-24 h-24 mx-auto rounded-full flex items-center justify-center" style="background: var(--doll-pink-light);">
+              <span class="text-4xl">🖐️</span>
+            </div>
+            <div class="absolute -top-2 -right-2 w-8 h-8 rounded-full text-white font-bold flex items-center justify-center" style="background: var(--doll-pink);">2</div>
+          </div>
+          <h3 class="font-semibold mb-2" style="color: var(--text-dark)">Crocheting</h3>
+          <p class="text-sm" style="color: var(--text-light)">Hand-crocheting each piece with careful attention to detail</p>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="text-center">
+          <div class="relative mb-4">
+            <div class="w-24 h-24 mx-auto rounded-full flex items-center justify-center" style="background: var(--pastel-lavender-light);">
+              <span class="text-4xl">🧵</span>
+            </div>
+            <div class="absolute -top-2 -right-2 w-8 h-8 rounded-full text-white font-bold flex items-center justify-center" style="background: var(--doll-lavender);">3</div>
+          </div>
+          <h3 class="font-semibold mb-2" style="color: var(--text-dark)">Assembly</h3>
+          <p class="text-sm" style="color: var(--text-light)">Carefully assembling all parts and adding the finishing touches</p>
+        </div>
+        
+        <!-- Step 4 -->
+        <div class="text-center">
+          <div class="relative mb-4">
+            <div class="w-24 h-24 mx-auto rounded-full flex items-center justify-center" style="background: var(--peach-pink-light);">
+              <span class="text-4xl">📦</span>
+            </div>
+            <div class="absolute -top-2 -right-2 w-8 h-8 rounded-full text-white font-bold flex items-center justify-center" style="background: var(--peach-pink);">4</div>
+          </div>
+          <h3 class="font-semibold mb-2" style="color: var(--text-dark)">Packaging</h3>
+          <p class="text-sm" style="color: var(--text-light)">Beautifully wrapping each doll with love and care</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="py-16" style="background: var(--doll-cream-dark);">
+    <div class="container">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div>
+          <p class="text-4xl font-bold mb-2" style="color: var(--mint-green);">500+</p>
+          <p style="color: var(--text-light);">Happy Customers</p>
+        </div>
+        <div>
+          <p class="text-4xl font-bold mb-2" style="color: var(--doll-pink);">1000+</p>
+          <p style="color: var(--text-light);">Dolls Created</p>
+        </div>
+        <div>
+          <p class="text-4xl font-bold mb-2" style="color: var(--doll-lavender);">50+</p>
+          <p style="color: var(--text-light);">Custom Designs</p>
+        </div>
+        <div>
+          <p class="text-4xl font-bold mb-2" style="color: var(--peach-pink);">5+</p>
+          <p style="color: var(--text-light);">Years of Crafting</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal Touch -->
+  <section class="py-16">
+    <div class="container">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="order-2 md:order-1">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="rounded-2xl overflow-hidden shadow-lg">
+              <img src="assetsimages/doll20260214222533.png" alt="Packaging" class="w-full h-40 object-cover">
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-lg mt-8">
+              <img src="assetsimages/doll20260214222726.png" alt="Yarn collection" class="w-full h-40 object-cover">
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-lg">
+              <img src="assetsimages/doll20260214222754.png" alt="Finished doll" class="w-full h-40 object-cover">
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-lg mt-4">
+              <img src="assetsimages/doll20260214222630.png" alt="Workspace" class="w-full h-40 object-cover">
+            </div>
+          </div>
+        </div>
+        
+        <div class="order-1 md:order-2">
+          <span class="text-sm font-semibold uppercase tracking-widest" style="color: var(--doll-pink);">The Personal Touch</span>
+          <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-6" style="color: var(--text-dark)">
+            Every Order is Special
+          </h2>
+          <div class="space-y-4" style="color: var(--text-light)">
+            <p>
+              When you order from The Dollies, you're not just getting a product – you're receiving a handcrafted piece of art made specifically for you.
+            </p>
+            <ul class="space-y-3 mt-6">
+              <li class="flex items-start gap-3">
+                <span class="text-xl">✨</span>
+                <span><strong style="color: var(--text-dark);">Handwritten Note</strong> – Every order comes with a personal thank you note</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-xl">🎀</span>
+                <span><strong style="color: var(--text-dark);">Beautiful Packaging</strong> – Each doll is wrapped with care and decorated with ribbons</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-xl">💌</span>
+                <span><strong style="color: var(--text-dark);">Free Gift</strong> – Small surprises included with every order</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-xl">📸</span>
+                <span><strong style="color: var(--text-dark);">Photo Update</strong> – We send you photos of your doll before shipping</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="py-16" style="background: linear-gradient(135deg, var(--doll-pink-light), var(--pastel-lavender-light));">
+    <div class="container">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4" style="color: var(--text-dark)">
+          Want to Connect?
+        </h2>
+        <p class="text-lg mb-8" style="color: var(--text-light)">
+          Have questions or want to discuss a custom order? We'd love to hear from you!
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="custom-order.html" class="btn-primary text-center">Start Custom Order</a>
+          <a href="shop.html" class="btn-outline text-center">Browse Collection</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer py-12">
+    <div class="container">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <!-- Brand -->
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <span class="text-3xl">🧸</span>
+            <span class="text-xl font-bold" style="font-family: 'Playfair Display', serif;">The Dollies</span>
+          </div>
+          <p class="text-sm" style="color: var(--text-light)">Handmade crochet dolls crafted with love and care.</p>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-sm hover:opacity-70 transition" style="color: var(--text-light)">Home</a></li>
+            <li><a href="shop.html" class="text-sm hover:opacity-70 transition" style="color: var(--text-light)">Shop</a></li>
+            <li><a href="custom-order.html" class="text-sm hover:opacity-70 transition" style="color: var(--text-light)">Custom Order</a></li>
+            <li><a href="about.html" class="text-sm hover:opacity-70 transition" style="color: var(--text-light)">About</a></li>
+          </ul>
+        </div>
+        
+        <!-- Customer Service -->
+        <div>
+          <h4 class="font-semibold mb-4">Support</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-sm hover:opacity-70 transition" style="color: var(--text-light)">Contact Us</a></li>
+            <li><a href="#" class="text-sm hover:opacity-70 transition" style="color: var(--text-light)">Shipping Info</a></li>
+            <li><a href="#" class="text-sm hover:opacity-70 transition" style="color: var(--text-light)">Returns</a></li>
+          </ul>
+        </div>
+        
+        <!-- Social Media -->
+        <div>
+          <h4 class="font-semibold mb-4">Follow Us</h4>
+          <div class="flex gap-4">
+            <a href="#" class="w-10 h-10 rounded-full flex items-center justify-center hover:opacity-70 transition" style="background: var(--mint-green-light)">
+              <span>📘</span>
+            </a>
+            <a href="https://www.instagram.com/the.dollies23?igsh=b2lqaDdlMHVjeGFh" target="_blank" class="w-10 h-10 rounded-full flex items-center justify-center hover:opacity-70 transition" style="background: var(--peach-pink-light)">
+              <span>📸</span>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full flex items-center justify-center hover:opacity-70 transition" style="background: var(--pastel-lavender-light)">
+              <span>🐦</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="border-t pt-8 text-center">
+        <p class="text-sm" style="color: var(--text-light)">© 2026 The Dollies. All rights reserved. Made with 🧸 and love</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  
+  <script>
+    // Add theme toggle event listener
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeToggle = document.getElementById('theme-toggle');
+      if (themeToggle) {
+        themeToggle.addEventListener('click', toggleTheme);
+      }
+    });
+  </script>
+</body>
+</html>
